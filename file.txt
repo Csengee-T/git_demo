@@ -1,3 +1,4 @@
 Elso verzio
 Feature1 valtozas
 Feature2 valtozas
+User1 modositasa a feature1 agon
